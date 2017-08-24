@@ -14,6 +14,6 @@ topic cmnd/sonoff/toggle
 cmnd/sonoff/status
 cuyo input sera por ejemplo un boton, o un time stamp interval
 
-Como crear un grafico en el dashboard
+[Como crear un grafico en el dashboard](https://github.com/gnkarn/Sonoff-Tasmota/wiki/Como-crear-un-grafico-en-el-dashboard)
 
      
