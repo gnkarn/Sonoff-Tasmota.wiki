@@ -16,7 +16,7 @@ return msg;
 
 y por otro lado una funcion , para la creacion de un grafico de tiempo
 
-var newMsg = { payload: msg.payload.length };
+``````var newMsg = { payload: msg.payload.length };
 if (msg.topic.includes("POWER")) {
         if (msg.payload=="OFF") {
         node.status({fill:"red",shape:"ring",text:msg.payload});
@@ -39,5 +39,4 @@ if (msg.topic.includes("STATUS")) {
         newMsg.payload = "1";
         }
 }
-return newMsg;
-
+return newMsg;``````
