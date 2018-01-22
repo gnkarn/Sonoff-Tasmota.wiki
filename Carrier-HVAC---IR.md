@@ -1,5 +1,11 @@
+use hvac1 branch to build special version of firmware for carrier IR control .
+
 to control my old Surrey HVAC , that follows Carrier IR codes , this code was modified to accept mqtt commands.
-The code is 32 bits long , first and second byte are address related , in this case B335 , byte 3 
+The code is 32 bits long , first and second byte are address related ( byte 0 and 1) , in this case B335
+byte2: high nible 9 = mode/fan/temp, A= power ON , D = power off , E= timer .
+byte2: low nible  Temperature ( see table and coding below)
+byte3: high nible = Mode ( see table)
+byte3: low nible = Swing ( F = on , 2 = off ).
 
 Address					
 0	1	2		3	
