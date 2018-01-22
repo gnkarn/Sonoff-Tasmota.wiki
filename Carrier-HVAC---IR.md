@@ -107,7 +107,39 @@ Still, to configure on HASS, is how to modify swing , and ventilation sets  whil
 the ON command will look : cmnd/hvac_1/Irsend {"Protocol": "CARRIER_AC","Bits":32,"data":3006638418} 
 
 ***
-
+| POWER | MODO    | mqtt | VENT | decimal    | c1   |
+|-------|---------|------|------|------------|------|
+| mode  | heat    |      | 2    | 3006633074 | 9472 |
+|       |         |      |      | 3006633087 | 947F |
+|       |         |      | 4    | 3006633202 | 94F2 |
+|       |         |      |      | 3006633215 | 94FF |
+|       |         |      | A    | 3006633138 | 94B2 |
+|       |         |      |      | 3006633151 | 94BF |
+|       |         |      | MAX  | 3006632962 | 9402 |
+|       |         |      |      | 3006632975 | 940F |
+|       | cold    | 1    | A    | 3006633071 | 946F |
+|       |         |      | 2    | 3006633186 | 94E2 |
+|       |         |      |      | 3006633199 | 94EF |
+|       |         |      | 4    | 3006632978 | 9412 |
+|       |         |      |      | 3006632991 | 941F |
+|       |         |      | A    | 3006633058 | 9462 |
+|       |         |      | MAX  | 3006633106 | 9492 |
+|       |         |      |      | 3006633119 | 949F |
+|       | HUMEDAD |      | 2    | 3006633135 | 94AF |
+|       | RECIRC  |      | 2    | 3006634306 | 9942 |
+|       |         |      |      | 3006634319 | 994F |
+|       |         |      | 4    | 3006634434 | 99C2 |
+|       |         |      |      | 3006634447 | 99CF |
+|       |         |      | A    | 3006634370 | 9982 |
+|       |         |      | MAX  | 3006634274 | 9922 |
+|       |         |      |      | 3006634287 | 992F |
+|       | VENT    | 1    | 4    | 3006634463 | 99DF |
+|       |         |      | 2    | 3006634322 | 9952 |
+|       |         |      |      | 3006634335 | 995F |
+|       |         |      | 4    | 3006634450 | 99D2 |
+|       |         |      | MAX  | 3006634290 | 9932 |
+| off   | RECIRC  | 1    | A    | 3006650767 | D98F |
+| ON    | RECIRC  | 1    | A    | 3006638418 | A952 |
 
 thanks to crankyoldgit  for his support on the IR library to include Carrier protocol.
 https://github.com/markszabo/IRremoteESP8266/issues/385
