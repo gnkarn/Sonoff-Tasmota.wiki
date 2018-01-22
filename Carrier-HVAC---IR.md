@@ -88,6 +88,21 @@ timer off 1	B335E49F
 * ``> and``
 * ``> 30C should be 0xD / 0b1101 (LSB)  or  0xB / 0b1011 (MSB)``
 
+files changed: IRremote
+xdrv.irremote.ino
+irremoteEsp8266.h , carrier is code 37 ,
+it is very important that enum ( order ) on IRremoteEsp8266.h ( enum decode type )and xdr_irremote.ino (KirRemoteProtocols[]) are exacly with the same order , otherwise codes will not match.
+IRsend.cpp , added protocol 15 = CARRIR_AC
+
+HASS configuration , i used HVAC platform and Climate component , but in the end i found much more practical to make use of the generic_thermostat platform, as it implement a controller that i can use to trigger cooling on and off automatically based on the actual temp and the set point.
+
+The control uses an enable command : send ON+ventilation command
+disable : sends OFF command
+The automatic generic thermostat , configured as HVAC , will send a cool to 17c ( it can be any temp cool enough to guarantee cooling), and will send a ventilation ( no cooling) when it is over the set point .
+The hysteresis or dead band is adjustable at the component level.
+
+Still, to configure on HASS, is how to modify swing , and ventilation sets  while keeping everithing else unchanged ( as the hvac will send the complete desired state each time, so this would require reading the last sent command , performing some masking and recomposing the code .
+
 thanks to crankyoldgit  for his support on the IR library to include Carrier protocol.
 
 https://github.com/markszabo/IRremoteESP8266/issues/385
