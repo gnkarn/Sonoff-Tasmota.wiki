@@ -1,5 +1,9 @@
 to control my old Surrey HVAC , that follows Carrier IR codes , this code was modified to accept mqtt commands.
+The code is 32 bits long , first and second byte are address related , in this case B335 , byte 3 
 
+Address					
+0	1	2		3	
+H	L	SPECIAL	TEMP	MODE	SWING
 See the list of commands included : 
 
 he remote control has this identification: 42QG5A55970
@@ -48,32 +52,36 @@ Fast heat	B335950F
 timer on 1	B335E93F
 timer off 1	B335E49F
 
-Temperature digit :
-9X9F	X =	TEMP
-	4	19
-	C	20
-	2	21
-	A	22
-	6	23
-	E	24
-	1	25
-	9	26
-	5	27
-	D	28
-	3	29
-	B	30
-  temp is coded in LSB first
+* Temperature digit :
+* 9X9F	X =	TEMP
+* 	4	19
+* 	C	20
+* 	2	21
+* 	A	22
+* 	6	23
+* 	E	24
+* 	1	25
+* 	9	26
+* 	5	27
+* 	D	28
+* 	3	29
+* 	B	30
+*   temp is coded in LSB first
 
-19C is 0x2 / 0b0010 (LSB)  or  0x4 / 0b0100 (MSB)
-20C is 0x3 / 0b0011 (LSB)  or  0xC / 0b1100 (MSB)
-21C is 0x4 / 0b0100 (LSB)  or  0x2 / 0b0010 (MSB)
-22C is 0x5 / 0b0101 (LSB)  or  0xA / 0b1010 (MSB)
-23C is 0x6 / 0b0110 (LSB)  or  0x6 / 0b0110 (MSB)
-24C is 0x7 / 0b0111 (LSB)  or  0xE / 0b1110 (MSB)
-25C is 0x8 / 0b1000 (LSB)  or  0x1 / 0b0001 (MSB)
-26C is 0x9 / 0b1001 (LSB)  or  0x9 / 0b1001 (MSB)
-27C is 0xA / 0b1010 (LSB)  or  0x5 / 0b0101 (MSB)
-28C is 0xB / 0b1011 (LSB)  or  0xD / 0b1101 (MSB)
-29C is 0xC / 0b1100 (LSB)  or  0x3 / 0b0011 (MSB)
-and
-30C should be 0xD / 0b1101 (LSB)  or  0xB / 0b1011 (MSB)
+* ``> 19C is 0x2 / 0b0010 (LSB)  or  0x4 / 0b0100 (MSB)``
+* ``> 20C is 0x3 / 0b0011 (LSB)  or  0xC / 0b1100 (MSB)``
+* ``> 21C is 0x4 / 0b0100 (LSB)  or  0x2 / 0b0010 (MSB)``
+* ``> 22C is 0x5 / 0b0101 (LSB)  or  0xA / 0b1010 (MSB)``
+* ``> 23C is 0x6 / 0b0110 (LSB)  or  0x6 / 0b0110 (MSB)``
+* ``> 24C is 0x7 / 0b0111 (LSB)  or  0xE / 0b1110 (MSB)``
+* ``> 25C is 0x8 / 0b1000 (LSB)  or  0x1 / 0b0001 (MSB)``
+* ``> 26C is 0x9 / 0b1001 (LSB)  or  0x9 / 0b1001 (MSB)``
+* ``> 27C is 0xA / 0b1010 (LSB)  or  0x5 / 0b0101 (MSB)``
+* ``> 28C is 0xB / 0b1011 (LSB)  or  0xD / 0b1101 (MSB)``
+* ``> 29C is 0xC / 0b1100 (LSB)  or  0x3 / 0b0011 (MSB)``
+* ``> and``
+* ``> 30C should be 0xD / 0b1101 (LSB)  or  0xB / 0b1011 (MSB)``
+
+thanks to crankyoldgit  for his support on the IR library to include Carrier protocol.
+
+https://github.com/markszabo/IRremoteESP8266/issues/385
