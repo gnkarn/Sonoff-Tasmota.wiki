@@ -7,16 +7,23 @@ byte2: low nible  Temperature ( see table and coding below)
 byte3: high nible = Mode ( see table)
 byte3: low nible = Swing ( F = on , 2 = off ).
 
-Address					
-0	1	2		3	
-H	L	SPECIAL	TEMP	MODE	SWING
+Address	byte 0 and 1 : HL address
+	2 : Special , TEMP
+ 	3 : MODE , SWING	
+
 See the list of commands included : 
 
 he remote control has this identification: 42QG5A55970
 the indoor unit can be 619EGX0090E0 or 619EGX0120E0 or 619EGX0180E0 or 619EGX0220E0
 
-in case it would be useful here is additional information
+it is not exacly a NEC code but is very similar , where  mark is 560 ms , Header is 16 x marks = 8960 ms and 8 x space = 4230 ms, then 32 bits , a mark , and a 20088 ms space a new header 32 Bits with inverted data , mark .
 
+DAta timings are aproximately : 
+1 = 628, -1312 ms
+0 = 628 ,-528
+
+code were red with the long_ir.ino arduino sketch .
+see: http://www.analysir.com/blog/2014/03/19/air-conditioners-problems-recording-long-infrared-remote-control-signals-arduino/
 
 mode | temp | fan | swing | code
 -- | -- | -- | -- | --
