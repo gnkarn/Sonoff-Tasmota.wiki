@@ -103,6 +103,10 @@ The hysteresis or dead band is adjustable at the component level.
 
 Still, to configure on HASS, is how to modify swing , and ventilation sets  while keeping everithing else unchanged ( as the hvac will send the complete desired state each time, so this would require reading the last sent command , performing some masking and recomposing the code .
 
+# MQTT commands
+the ON command will look : cmnd/hvac_1/Irsend {"Protocol": "CARRIER_AC","Bits":32,"data":3006638418} 
+
+
 thanks to crankyoldgit  for his support on the IR library to include Carrier protocol.
 
 https://github.com/markszabo/IRremoteESP8266/issues/385
