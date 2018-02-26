@@ -4,7 +4,7 @@ WIKI original : [WIKI original](https://github.com/arendst/Sonoff-Tasmota/wiki)
 
 MPX es un protocolo de alarmas , en este caso se descodifica este protocolo para poder utilizar la red de sensores y así utilizarla para varios otros propósitos relacionados con la automatizacion del hogar.
 
-## PROTOCOLO
+## PROTOCOLO MPX
 numero de bits 16
 tipo asincrónico 
 código de bit , Mark and Space
