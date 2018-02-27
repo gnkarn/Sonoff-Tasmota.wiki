@@ -31,3 +31,8 @@ Sensor ya armado listo para montar:
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/sensoresp12-mpx.jpg)
 
 Aldetectar movimiento en cualquier zona , el ESP tambien lo indica con su led.
+
+## Configuracion del modulo 
+
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/mpx-config.jpg)
+
