@@ -23,9 +23,9 @@ ESp instalado en su "break out board"
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/esp12-armado.jpg)
 placa con fuente de alimentacion , y circuito para acondicionar la señal a 3.3v
 
-https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/placaEsp12-Front.jpg
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/placaEsp12-Front.jpg)
 
-https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/placaEsp12-back.jpg
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/placaEsp12-back.jpg)
 
 Sensor ya armado listo para montar:
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/sensoresp12-mpx.jpg)
