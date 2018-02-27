@@ -9,7 +9,7 @@ primero corre la función para inicializar el sistema , **setup()**
 se inicializa la funcion para **generar una interrupción** al detectar un cambio de estado ( CHANGE) , y llamar a la rutina de interrupción .
 En esta rutina se miden los tiempos de  los estados en alto y bajo , para guardarlos en un buffer que luego sera el analizara el decodificador .
 
-Luego corre el **Loop() **donde se llama a la función StateLoop() , responsable de ejecutar procesos con distinta frecuencia.
+Luego corre el **Loop()** donde se llama a la función **StateLoop()** , responsable de ejecutar procesos con distinta frecuencia.
 
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/loop-flow.jpg)
 
