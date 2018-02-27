@@ -4,4 +4,4 @@ WIKI original : [WIKI original](https://github.com/arendst/Sonoff-Tasmota/wiki)
 
 La libreria de IR , ha sido modificada para acomodar el protocolo de un antiguo split Surrey que tiene electronica de Carrier , y también otra version  desarrollada para descodificar un protocolo digital que no proviene de infrarrojo, sino directamente una señal via cable ( par trenzado ) , y dado que esta libertaria esta pensada para descodificar señales midiendo los intervalos de tiempo entre estados bajos y altos , especificando el formato que tiene el frame donde se insertan los bits de datos , es que me pareció la mejor herramienta ( que yo conozco ) , para poder hacerlo . Y el otro motivo es que esta libertaria es considerada en las dos implementaciones que mas me han interesado para instalar en dispositivos finales de automación basados en ESP8266 ( Tasmota y Spurna) .
 
-![](Sonoff-Tasmota/fotos/mpx_trama.jpg)
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/mpx_trama.jpg)
