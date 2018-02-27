@@ -13,6 +13,21 @@ Luego corre el **Loop()** donde se llama a la función **StateLoop()** , respons
 
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/loop-flow.jpg)
 
+
 En loop que se ejecuta 10 veces por segundo se llama a la función que verifica si ha llegado un frame para decodificar y en caso que el mismo se corresponda con un "formato" de protocolo MPX, entonces continua su descodificación y finalmente el envío del mensaje Mqtt indicando cual es la Zona ( código) detectado.
 
 Para detectar si el código recibido se corresponde con el protocolo MPX es que la función **MatchData** compara los tiempos de la secuencia en el buffer, con los tiempos std de un uno, un cero, y el Footer ( no hay header)  y el formato de un frame MPX .
+
+Los codigos de zona se definen en IRrecvMpx.ino
+
+`uint8_t DetectAlarmZone(uint64_t zone){`
+
+        if (zone == 0x9665) return 6; // dormitory
+        if (zone == 0x9653) return 5; // escritoire
+        if (zone == 0x1640) return 4; // matrix
+        if (zone == 0x9630) return 3; // liv/coc
+        if (zone == 0x9653) return 2; // patio
+        if (zone == 0x1615) return 1; // entrada
+        if (zone == 0x17F5) return 31; // dispense
+        return 0;
+}
