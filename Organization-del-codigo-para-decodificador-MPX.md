@@ -31,3 +31,7 @@ Los codigos de zona se definen en IRrecvMpx.ino
         if (zone == 0x17F5) return 31; // dispense
         return 0;
 }
+
+## Formato del mensaje generado mensaje generado 
+
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/mpx-mqtt.jpg)
