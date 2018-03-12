@@ -35,3 +35,5 @@ Los codigos de zona se definen en IRrecvMpx.ino
 ## Formato del mensaje generado mensaje generado 
 
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/mpx-mqtt.jpg)
+
+En este caso mientras todos los sensores están inactivos, la respuesta es "0" , y luego al activarse , el numero de la zona va al Dato del mensaje JSON .
