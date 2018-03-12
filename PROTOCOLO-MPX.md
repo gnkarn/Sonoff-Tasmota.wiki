@@ -30,9 +30,9 @@ placa con fuente de alimentacion , y circuito para acondicionar la señal a 3.3v
 Sensor ya armado listo para montar:
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/sensoresp12-mpx.jpg)
 
-Aldetectar movimiento en cualquier zona , el ESP tambien lo indica con su led.
+Al detectar movimiento en cualquier zona , el ESP tambien lo indica con su led.
 
-Connexion de la salida MPX al decodificador ESP12F
+### Connexion de la salida MPX al decodificador ESP12F
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/pirMPX.jpg)
 ## Configuracion del modulo 
 
