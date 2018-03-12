@@ -96,9 +96,11 @@ timer off 1	B335E49F
 * ``> and``
 * ``> 30C should be 0xD / 0b1101 (LSB)  or  0xB / 0b1011 (MSB)``
 
-files changed: IRremote
-xdrv.irremote.ino
-irremoteEsp8266.h , carrier is code 37 ,
+files changed: 
+* IRremote
+* xdrv.irremote.ino
+* irremoteEsp8266.h 
+carrier is code 37 ,
 it is very important that enum ( order ) on IRremoteEsp8266.h ( enum decode type )and xdr_irremote.ino (KirRemoteProtocols[]) are exacly with the same order , otherwise codes will not match.
 IRsend.cpp , added protocol 15 = CARRIR_AC
 
