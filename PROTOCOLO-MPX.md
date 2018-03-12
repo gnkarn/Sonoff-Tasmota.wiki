@@ -32,7 +32,8 @@ Sensor ya armado listo para montar:
 
 Aldetectar movimiento en cualquier zona , el ESP tambien lo indica con su led.
 
+Connexion de la salida MPX al decodificador ESP12F
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/pirMPX.jpg)
 ## Configuracion del modulo 
 
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/mpx-config.jpg)
-
