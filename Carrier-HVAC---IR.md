@@ -69,19 +69,23 @@ timer on 1	B335E93F
 timer off 1	B335E49F
 
 * Temperature digit :
-* 9X9F	X =	TEMP
-* 	4	19
-* 	C	20
-* 	2	21
-* 	A	22
-* 	6	23
-* 	E	24
-* 	1	25
-* 	9	26
-* 	5	27
-* 	D	28
-* 	3	29
-* 	B	30
+* 9X9F
+
+X |	TEMP
+-- | -- 
+4 |	19
+C |	20
+2 |	21
+A |	22
+6 |	23
+E |	24
+1 |	25
+9 |	26
+5 |	27
+D |	28
+3 |	29
+B |	30
+
 *   temp is coded in LSB first
 
 * ``> 19C is 0x2 / 0b0010 (LSB)  or  0x4 / 0b0100 (MSB)``
