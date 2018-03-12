@@ -24,7 +24,8 @@ DAta timings are aproximately :
 1 = 628, -1312 ms
 0 = 628 ,-528
 
-code were red with the long_ir.ino arduino sketch .
+## IR Command codes 
+code were decoded with by using the long_ir.ino arduino sketch .
 see: http://www.analysir.com/blog/2014/03/19/air-conditioners-problems-recording-long-infrared-remote-control-signals-arduino/
 
 mode | temp | fan | swing | code
