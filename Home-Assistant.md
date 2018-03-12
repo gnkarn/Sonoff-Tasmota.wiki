@@ -5,3 +5,8 @@ Esta es la parte que no coincidira con la rama principal de tasmota , dado que e
 
 En primer lugar se configura cada sensor de movimiento como un sensor binario en HASS
 
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/hass-pirBinary.jpg)
+
+luego implementamos contadores que nos indican la cantidad de veces que se activo cada sensor durante este dia .
+
+![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/hass-pirZonas.jpg)
