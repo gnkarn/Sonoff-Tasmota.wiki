@@ -102,11 +102,13 @@ files changed:
 * IRremote
 * xdrv.irremote.ino
 * irremoteEsp8266.h 
+
 carrier is code 37 ,
 it is very important that enum ( order ) on IRremoteEsp8266.h ( enum decode type )and xdr_irremote.ino (KirRemoteProtocols[]) are exacly with the same order , otherwise codes will not match.
 IRsend.cpp , added protocol 15 = CARRIR_AC
 
-HASS configuration , i used HVAC platform and Climate component , but in the end i found much more practical to make use of the generic_thermostat platform, as it implement a controller that i can use to trigger cooling on and off automatically based on the actual temp and the set point.
+## HASS configuration 
+ i used HVAC platform and Climate component , but in the end i found much more practical to make use of the generic_thermostat platform, as it implement a controller that i can use to trigger cooling on and off automatically based on the actual temp and the set point.
 
 The control uses an enable command : send ON+ventilation command
 disable : sends OFF command
