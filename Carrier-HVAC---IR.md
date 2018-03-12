@@ -17,7 +17,8 @@ See the list of commands included :
 the remote control has this identification: 42QG5A55970
 the indoor unit can be 619EGX0090E0 or 619EGX0120E0 or 619EGX0180E0 or 619EGX0220E0
 
-it is not exacly a NEC code but is very similar , where  mark is 560 ms , Header is 16 x marks = 8960 ms and 8 x space = 4230 ms, then 32 bits , a mark , and a 20088 ms space a new header 32 Bits with inverted data , mark .
+## IR Frame definition 
+it is not exacly a NEC code but is very similar , where  mark is 560 ms , Header is 16 x marks = 8960 ms and 8 x space = 4230 ms, then 32 bits , a mark , and a 20088 ms space a new header ,32 Bits with inverted data , mark .
 
 DAta timings are aproximately : 
 1 = 628, -1312 ms
