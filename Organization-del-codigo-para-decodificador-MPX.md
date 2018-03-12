@@ -22,13 +22,13 @@ Los codigos de zona se definen en IRrecvMpx.ino
 
 `uint8_t DetectAlarmZone(uint64_t zone){`
 
-        if (zone == 0x9665) return 6; // dormitory
-        if (zone == 0x9653) return 5; // escritoire
-        if (zone == 0x1640) return 4; // matrix
+        if (zone == 0x9665) return 6; // dormitorio
+        if (zone == 0x9653) return 5; // escritorio
+        if (zone == 0x1640) return 4; // habitation ppal
         if (zone == 0x9630) return 3; // liv/coc
         if (zone == 0x9653) return 2; // patio
         if (zone == 0x1615) return 1; // entrada
-        if (zone == 0x17F5) return 31; // dispense
+        if (zone == 0x17F5) return 31; // despensa
         return 0;
 }
 
