@@ -6,6 +6,8 @@ primero corre la función para inicializar el sistema , **setup()**
 
 ![](https://github.com/gnkarn/Sonoff-Tasmota/blob/mpx/fotos/setup-flow.jpg)
 
+El decodificador MPX se relaciona con el descodificador IR , solo porque he decidido utilizar su lógica , ya que esta muy bien integrado en el firmware de tasmota , y esto facilita el poder utilizar el resto de las capacidades ya desarrolladas en el mismo.
+
 se inicializa la funcion para **generar una interrupción** al detectar un cambio de estado ( CHANGE) , y llamar a la rutina de interrupción .
 En esta rutina se miden los tiempos de  los estados en alto y bajo , para guardarlos en un buffer que luego sera el analizara el decodificador .
 
