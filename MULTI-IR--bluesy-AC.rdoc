@@ -9,7 +9,7 @@ this is the input to the tool
 and this is the output:
 Found 227 timing entries.
 Potential Mark Candidates:
-[3730, 634]
+[3730, 634]}))
 Potential Space Candidates:
 [1496, 1130, 476]
 
