@@ -80,9 +80,8 @@ void IRsend::sendXYZ(uint8_t data[], uint16_t nbytes, uint16_t repeat) {
                 true, 0, 50);
 }
 
-mark and space timing
-
+### mark and space timing
 ![Mark and space](https://github.com/gnkarn/Sonoff-Tasmota/blob/master/pictures/Screen%20Shot%202018-05-29%20at%2020.44.04.png)
 
-measure carrier frequency
+### meassure carrier frequency
 ![carrier f](https://github.com/gnkarn/Sonoff-Tasmota/blob/master/pictures/Screen%20Shot%202018-05-29%20at%2020.44.21.png)
