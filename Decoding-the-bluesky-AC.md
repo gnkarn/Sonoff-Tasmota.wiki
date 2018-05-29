@@ -2,3 +2,17 @@
 
 ![1](https://github.com/gnkarn/Sonoff-Tasmota/blob/master/pictures/Screen%20Shot%202018-05-29%20at%2020.08.36.png)
 ![2](https://github.com/gnkarn/Sonoff-Tasmota/blob/master/pictures/Screen%20Shot%202018-05-29%20at%2020.08.50.png)
+
+## Decoded summary matrix 
+
+![1](https://github.com/gnkarn/Sonoff-Tasmota/blob/master/pictures/Screen%20Shot%202018-05-29%20at%2020.21.04.png)
+
+![2](https://github.com/gnkarn/Sonoff-Tasmota/blob/master/pictures/Screen%20Shot%202018-05-29%20at%2020.22.20.png)
+
+## USING THE COMMAND FROM TASMOTA 
+
+`cmnd/Multi-IR/irhvac {"VENDOR": "BLUESKY","POWER":1,"MODE":"H","FANSPEED":1,"SWING":1,"TEMP":31}`
+
+*  kFanSwingOptions = "12345S" ( 1: top position , 5: pointing down, 6: not used , 7 swing )
+*  kFanSpeedOptions = "A12345"; Auto, 1: Sleep, vent speeds 2,3,5  4: not used 
+*  kHvacModeOptions = "HDCAV" ( Heat,Dry,Cool,Auto,Vent)
